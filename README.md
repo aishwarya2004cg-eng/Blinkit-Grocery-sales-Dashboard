@@ -1,0 +1,2 @@
+# Blinkit Grocery sales Dashboard
+* Analyzed Blinkit grocery sales data using MySQL and Power BI to evaluate sales performance, customer preferences, and product category trends.  * Developed an interactive Power BI dashboard featuring KPIs, sales trends, outlet performance, and category-wise revenue analysis.  * Generated actionable business insights through data visualization to support inventory planning and data-driven decision-making.
